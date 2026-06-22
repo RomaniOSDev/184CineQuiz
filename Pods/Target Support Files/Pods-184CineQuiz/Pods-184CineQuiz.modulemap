@@ -1,0 +1,6 @@
+framework module Pods_184CineQuiz {
+  umbrella header "Pods-184CineQuiz-umbrella.h"
+
+  export *
+  module * { export * }
+}

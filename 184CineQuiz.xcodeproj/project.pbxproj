@@ -3,33 +3,191 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 63;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		3022F2EE2FE94A4700847CF8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3022F2E42FE94A4700847CF8 /* Assets.xcassets */; };
+		3022F2F02FE94A4700847CF8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3022F2E82FE94A4700847CF8 /* LaunchScreen.storyboard */; };
+		3022F2F12FE94A4700847CF8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3022F2EA2FE94A4700847CF8 /* Main.storyboard */; };
+		3022F2F22FE94A4700847CF8 /* CineQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F23F2FE94A4700847CF8 /* CineQuizApp.swift */; };
+		3022F2F32FE94A4700847CF8 /* CustomCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2412FE94A4700847CF8 /* CustomCells.swift */; };
+		3022F2F42FE94A4700847CF8 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2422FE94A4700847CF8 /* SharedComponents.swift */; };
+		3022F2F52FE94A4700847CF8 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2442FE94A4700847CF8 /* Date+Extensions.swift */; };
+		3022F2F62FE94A4700847CF8 /* View+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2452FE94A4700847CF8 /* View+Theme.swift */; };
+		3022F2F72FE94A4700847CF8 /* AppExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2472FE94A4700847CF8 /* AppExternalLink.swift */; };
+		3022F2F82FE94A4700847CF8 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2482FE94A4700847CF8 /* AppRouter.swift */; };
+		3022F2F92FE94A4700847CF8 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2492FE94A4700847CF8 /* AppTheme.swift */; };
+		3022F2FA2FE94A4700847CF8 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F24C2FE94A4700847CF8 /* AppSettings.swift */; };
+		3022F2FB2FE94A4700847CF8 /* FriendGameSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F24D2FE94A4700847CF8 /* FriendGameSetup.swift */; };
+		3022F2FC2FE94A4700847CF8 /* GameSessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F24E2FE94A4700847CF8 /* GameSessionRecord.swift */; };
+		3022F2FD2FE94A4700847CF8 /* GameStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F24F2FE94A4700847CF8 /* GameStatistics.swift */; };
+		3022F2FE2FE94A4700847CF8 /* LeaderboardEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2502FE94A4700847CF8 /* LeaderboardEntry.swift */; };
+		3022F2FF2FE94A4700847CF8 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2512FE94A4700847CF8 /* Question.swift */; };
+		3022F3002FE94A4700847CF8 /* QuestionCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2522FE94A4700847CF8 /* QuestionCollection.swift */; };
+		3022F3012FE94A4700847CF8 /* QuizSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2532FE94A4700847CF8 /* QuizSession.swift */; };
+		3022F3022FE94A4700847CF8 /* CollectionsEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2552FE94A4700847CF8 /* CollectionsEntity.swift */; };
+		3022F3032FE94A4700847CF8 /* CollectionsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2582FE94A4700847CF8 /* CollectionsPresenter.swift */; };
+		3022F3042FE94A4700847CF8 /* CollectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F25B2FE94A4700847CF8 /* CollectionsView.swift */; };
+		3022F3052FE94A4700847CF8 /* FriendSetupEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F25E2FE94A4700847CF8 /* FriendSetupEntity.swift */; };
+		3022F3062FE94A4700847CF8 /* FriendSetupPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2612FE94A4700847CF8 /* FriendSetupPresenter.swift */; };
+		3022F3072FE94A4700847CF8 /* FriendSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2642FE94A4700847CF8 /* FriendSetupView.swift */; };
+		3022F3082FE94A4700847CF8 /* GameHistoryEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2672FE94A4700847CF8 /* GameHistoryEntity.swift */; };
+		3022F3092FE94A4700847CF8 /* GameHistoryPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F26A2FE94A4700847CF8 /* GameHistoryPresenter.swift */; };
+		3022F30A2FE94A4700847CF8 /* GameHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F26D2FE94A4700847CF8 /* GameHistoryView.swift */; };
+		3022F30B2FE94A4700847CF8 /* HomeEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2702FE94A4700847CF8 /* HomeEntity.swift */; };
+		3022F30C2FE94A4700847CF8 /* HomeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2722FE94A4700847CF8 /* HomeInteractor.swift */; };
+		3022F30D2FE94A4700847CF8 /* HomePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2742FE94A4700847CF8 /* HomePresenter.swift */; };
+		3022F30E2FE94A4700847CF8 /* HomeRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2762FE94A4700847CF8 /* HomeRouter.swift */; };
+		3022F30F2FE94A4700847CF8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2782FE94A4700847CF8 /* HomeView.swift */; };
+		3022F3102FE94A4700847CF8 /* HomeWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2792FE94A4700847CF8 /* HomeWidgets.swift */; };
+		3022F3112FE94A4700847CF8 /* LeaderboardEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F27C2FE94A4700847CF8 /* LeaderboardEntity.swift */; };
+		3022F3122FE94A4700847CF8 /* LeaderboardInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F27E2FE94A4700847CF8 /* LeaderboardInteractor.swift */; };
+		3022F3132FE94A4700847CF8 /* LeaderboardPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2802FE94A4700847CF8 /* LeaderboardPresenter.swift */; };
+		3022F3142FE94A4700847CF8 /* LeaderboardRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2822FE94A4700847CF8 /* LeaderboardRouter.swift */; };
+		3022F3152FE94A4700847CF8 /* LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2842FE94A4700847CF8 /* LeaderboardView.swift */; };
+		3022F3162FE94A4700847CF8 /* MyQuestionsEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2872FE94A4700847CF8 /* MyQuestionsEntity.swift */; };
+		3022F3172FE94A4700847CF8 /* MyQuestionsInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2892FE94A4700847CF8 /* MyQuestionsInteractor.swift */; };
+		3022F3182FE94A4700847CF8 /* MyQuestionsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F28B2FE94A4700847CF8 /* MyQuestionsPresenter.swift */; };
+		3022F3192FE94A4700847CF8 /* MyQuestionsRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F28D2FE94A4700847CF8 /* MyQuestionsRouter.swift */; };
+		3022F31A2FE94A4700847CF8 /* MyQuestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F28F2FE94A4700847CF8 /* MyQuestionsView.swift */; };
+		3022F31B2FE94A4700847CF8 /* OnboardingEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2922FE94A4700847CF8 /* OnboardingEntity.swift */; };
+		3022F31C2FE94A4700847CF8 /* OnboardingPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2942FE94A4700847CF8 /* OnboardingPresenter.swift */; };
+		3022F31D2FE94A4700847CF8 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2962FE94A4700847CF8 /* OnboardingView.swift */; };
+		3022F31E2FE94A4700847CF8 /* PackPickerEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2992FE94A4700847CF8 /* PackPickerEntity.swift */; };
+		3022F31F2FE94A4700847CF8 /* PackPickerPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F29C2FE94A4700847CF8 /* PackPickerPresenter.swift */; };
+		3022F3202FE94A4700847CF8 /* PackPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F29F2FE94A4700847CF8 /* PackPickerView.swift */; };
+		3022F3212FE94A4700847CF8 /* QuestionCreateEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2A22FE94A4700847CF8 /* QuestionCreateEntity.swift */; };
+		3022F3222FE94A4700847CF8 /* QuestionCreateInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2A42FE94A4700847CF8 /* QuestionCreateInteractor.swift */; };
+		3022F3232FE94A4700847CF8 /* QuestionCreatePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2A62FE94A4700847CF8 /* QuestionCreatePresenter.swift */; };
+		3022F3242FE94A4700847CF8 /* QuestionCreateRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2A82FE94A4700847CF8 /* QuestionCreateRouter.swift */; };
+		3022F3252FE94A4700847CF8 /* QuestionCreateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2AA2FE94A4700847CF8 /* QuestionCreateView.swift */; };
+		3022F3262FE94A4700847CF8 /* QuizEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2AD2FE94A4700847CF8 /* QuizEntity.swift */; };
+		3022F3272FE94A4700847CF8 /* QuizInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2AF2FE94A4700847CF8 /* QuizInteractor.swift */; };
+		3022F3282FE94A4700847CF8 /* QuizPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2B12FE94A4700847CF8 /* QuizPresenter.swift */; };
+		3022F3292FE94A4700847CF8 /* QuizRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2B32FE94A4700847CF8 /* QuizRouter.swift */; };
+		3022F32A2FE94A4700847CF8 /* QuizModuleContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2B52FE94A4700847CF8 /* QuizModuleContainer.swift */; };
+		3022F32B2FE94A4700847CF8 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2B62FE94A4700847CF8 /* QuizView.swift */; };
+		3022F32C2FE94A4700847CF8 /* ResultsEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2B92FE94A4700847CF8 /* ResultsEntity.swift */; };
+		3022F32D2FE94A4700847CF8 /* ResultsInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2BB2FE94A4700847CF8 /* ResultsInteractor.swift */; };
+		3022F32E2FE94A4700847CF8 /* ResultsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2BD2FE94A4700847CF8 /* ResultsPresenter.swift */; };
+		3022F32F2FE94A4700847CF8 /* ResultsRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2BF2FE94A4700847CF8 /* ResultsRouter.swift */; };
+		3022F3302FE94A4700847CF8 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2C12FE94A4700847CF8 /* ResultsView.swift */; };
+		3022F3312FE94A4700847CF8 /* SettingsEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2C42FE94A4700847CF8 /* SettingsEntity.swift */; };
+		3022F3322FE94A4700847CF8 /* SettingsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2C72FE94A4700847CF8 /* SettingsPresenter.swift */; };
+		3022F3332FE94A4700847CF8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2CA2FE94A4700847CF8 /* SettingsView.swift */; };
+		3022F3342FE94A4700847CF8 /* StatisticsEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2CD2FE94A4700847CF8 /* StatisticsEntity.swift */; };
+		3022F3352FE94A4700847CF8 /* StatisticsInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2CF2FE94A4700847CF8 /* StatisticsInteractor.swift */; };
+		3022F3362FE94A4700847CF8 /* StatisticsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2D12FE94A4700847CF8 /* StatisticsPresenter.swift */; };
+		3022F3372FE94A4700847CF8 /* StatisticsRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2D32FE94A4700847CF8 /* StatisticsRouter.swift */; };
+		3022F3382FE94A4700847CF8 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2D52FE94A4700847CF8 /* StatisticsView.swift */; };
+		3022F3392FE94A4700847CF8 /* ExtendedServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DA2FE94A4700847CF8 /* ExtendedServices.swift */; };
+		3022F33A2FE94A4700847CF8 /* FeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DB2FE94A4700847CF8 /* FeedbackService.swift */; };
+		3022F33B2FE94A4700847CF8 /* QuestionPacksProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DC2FE94A4700847CF8 /* QuestionPacksProvider.swift */; };
+		3022F33C2FE94A4700847CF8 /* QuizEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DD2FE94A4700847CF8 /* QuizEngine.swift */; };
+		3022F33D2FE94A4700847CF8 /* QuizQuestionProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DE2FE94A4700847CF8 /* QuizQuestionProvider.swift */; };
+		3022F33E2FE94A4700847CF8 /* Repositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2DF2FE94A4700847CF8 /* Repositories.swift */; };
+		3022F33F2FE94A4700847CF8 /* SampleQuestionsProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2E02FE94A4700847CF8 /* SampleQuestionsProvider.swift */; };
+		3022F3402FE94A4700847CF8 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2E12FE94A4700847CF8 /* StorageService.swift */; };
+		3022F3412FE94A4700847CF8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2E32FE94A4700847CF8 /* AppDelegate.swift */; };
+		3022F3422FE94A4700847CF8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2E52FE94A4700847CF8 /* ContentView.swift */; };
+		3022F3432FE94A4700847CF8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2EB2FE94A4700847CF8 /* SceneDelegate.swift */; };
+		3022F3442FE94A4700847CF8 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3022F2EC2FE94A4700847CF8 /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3022DDA22FE5286200847CF8 /* 184CineQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 184CineQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3022F23F2FE94A4700847CF8 /* CineQuizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CineQuizApp.swift; sourceTree = "<group>"; };
+		3022F2412FE94A4700847CF8 /* CustomCells.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCells.swift; sourceTree = "<group>"; };
+		3022F2422FE94A4700847CF8 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		3022F2442FE94A4700847CF8 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		3022F2452FE94A4700847CF8 /* View+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Theme.swift"; sourceTree = "<group>"; };
+		3022F2472FE94A4700847CF8 /* AppExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExternalLink.swift; sourceTree = "<group>"; };
+		3022F2482FE94A4700847CF8 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		3022F2492FE94A4700847CF8 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		3022F24C2FE94A4700847CF8 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		3022F24D2FE94A4700847CF8 /* FriendGameSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendGameSetup.swift; sourceTree = "<group>"; };
+		3022F24E2FE94A4700847CF8 /* GameSessionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSessionRecord.swift; sourceTree = "<group>"; };
+		3022F24F2FE94A4700847CF8 /* GameStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatistics.swift; sourceTree = "<group>"; };
+		3022F2502FE94A4700847CF8 /* LeaderboardEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardEntry.swift; sourceTree = "<group>"; };
+		3022F2512FE94A4700847CF8 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		3022F2522FE94A4700847CF8 /* QuestionCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCollection.swift; sourceTree = "<group>"; };
+		3022F2532FE94A4700847CF8 /* QuizSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSession.swift; sourceTree = "<group>"; };
+		3022F2552FE94A4700847CF8 /* CollectionsEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionsEntity.swift; sourceTree = "<group>"; };
+		3022F2582FE94A4700847CF8 /* CollectionsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionsPresenter.swift; sourceTree = "<group>"; };
+		3022F25B2FE94A4700847CF8 /* CollectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionsView.swift; sourceTree = "<group>"; };
+		3022F25E2FE94A4700847CF8 /* FriendSetupEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendSetupEntity.swift; sourceTree = "<group>"; };
+		3022F2612FE94A4700847CF8 /* FriendSetupPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendSetupPresenter.swift; sourceTree = "<group>"; };
+		3022F2642FE94A4700847CF8 /* FriendSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendSetupView.swift; sourceTree = "<group>"; };
+		3022F2672FE94A4700847CF8 /* GameHistoryEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHistoryEntity.swift; sourceTree = "<group>"; };
+		3022F26A2FE94A4700847CF8 /* GameHistoryPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHistoryPresenter.swift; sourceTree = "<group>"; };
+		3022F26D2FE94A4700847CF8 /* GameHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHistoryView.swift; sourceTree = "<group>"; };
+		3022F2702FE94A4700847CF8 /* HomeEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeEntity.swift; sourceTree = "<group>"; };
+		3022F2722FE94A4700847CF8 /* HomeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInteractor.swift; sourceTree = "<group>"; };
+		3022F2742FE94A4700847CF8 /* HomePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenter.swift; sourceTree = "<group>"; };
+		3022F2762FE94A4700847CF8 /* HomeRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRouter.swift; sourceTree = "<group>"; };
+		3022F2782FE94A4700847CF8 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3022F2792FE94A4700847CF8 /* HomeWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgets.swift; sourceTree = "<group>"; };
+		3022F27C2FE94A4700847CF8 /* LeaderboardEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardEntity.swift; sourceTree = "<group>"; };
+		3022F27E2FE94A4700847CF8 /* LeaderboardInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardInteractor.swift; sourceTree = "<group>"; };
+		3022F2802FE94A4700847CF8 /* LeaderboardPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardPresenter.swift; sourceTree = "<group>"; };
+		3022F2822FE94A4700847CF8 /* LeaderboardRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardRouter.swift; sourceTree = "<group>"; };
+		3022F2842FE94A4700847CF8 /* LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardView.swift; sourceTree = "<group>"; };
+		3022F2872FE94A4700847CF8 /* MyQuestionsEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQuestionsEntity.swift; sourceTree = "<group>"; };
+		3022F2892FE94A4700847CF8 /* MyQuestionsInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQuestionsInteractor.swift; sourceTree = "<group>"; };
+		3022F28B2FE94A4700847CF8 /* MyQuestionsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQuestionsPresenter.swift; sourceTree = "<group>"; };
+		3022F28D2FE94A4700847CF8 /* MyQuestionsRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQuestionsRouter.swift; sourceTree = "<group>"; };
+		3022F28F2FE94A4700847CF8 /* MyQuestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQuestionsView.swift; sourceTree = "<group>"; };
+		3022F2922FE94A4700847CF8 /* OnboardingEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingEntity.swift; sourceTree = "<group>"; };
+		3022F2942FE94A4700847CF8 /* OnboardingPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPresenter.swift; sourceTree = "<group>"; };
+		3022F2962FE94A4700847CF8 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3022F2992FE94A4700847CF8 /* PackPickerEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackPickerEntity.swift; sourceTree = "<group>"; };
+		3022F29C2FE94A4700847CF8 /* PackPickerPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackPickerPresenter.swift; sourceTree = "<group>"; };
+		3022F29F2FE94A4700847CF8 /* PackPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackPickerView.swift; sourceTree = "<group>"; };
+		3022F2A22FE94A4700847CF8 /* QuestionCreateEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreateEntity.swift; sourceTree = "<group>"; };
+		3022F2A42FE94A4700847CF8 /* QuestionCreateInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreateInteractor.swift; sourceTree = "<group>"; };
+		3022F2A62FE94A4700847CF8 /* QuestionCreatePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreatePresenter.swift; sourceTree = "<group>"; };
+		3022F2A82FE94A4700847CF8 /* QuestionCreateRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreateRouter.swift; sourceTree = "<group>"; };
+		3022F2AA2FE94A4700847CF8 /* QuestionCreateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCreateView.swift; sourceTree = "<group>"; };
+		3022F2AD2FE94A4700847CF8 /* QuizEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEntity.swift; sourceTree = "<group>"; };
+		3022F2AF2FE94A4700847CF8 /* QuizInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizInteractor.swift; sourceTree = "<group>"; };
+		3022F2B12FE94A4700847CF8 /* QuizPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizPresenter.swift; sourceTree = "<group>"; };
+		3022F2B32FE94A4700847CF8 /* QuizRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizRouter.swift; sourceTree = "<group>"; };
+		3022F2B52FE94A4700847CF8 /* QuizModuleContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizModuleContainer.swift; sourceTree = "<group>"; };
+		3022F2B62FE94A4700847CF8 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		3022F2B92FE94A4700847CF8 /* ResultsEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsEntity.swift; sourceTree = "<group>"; };
+		3022F2BB2FE94A4700847CF8 /* ResultsInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsInteractor.swift; sourceTree = "<group>"; };
+		3022F2BD2FE94A4700847CF8 /* ResultsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsPresenter.swift; sourceTree = "<group>"; };
+		3022F2BF2FE94A4700847CF8 /* ResultsRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsRouter.swift; sourceTree = "<group>"; };
+		3022F2C12FE94A4700847CF8 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		3022F2C42FE94A4700847CF8 /* SettingsEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsEntity.swift; sourceTree = "<group>"; };
+		3022F2C72FE94A4700847CF8 /* SettingsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPresenter.swift; sourceTree = "<group>"; };
+		3022F2CA2FE94A4700847CF8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3022F2CD2FE94A4700847CF8 /* StatisticsEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsEntity.swift; sourceTree = "<group>"; };
+		3022F2CF2FE94A4700847CF8 /* StatisticsInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsInteractor.swift; sourceTree = "<group>"; };
+		3022F2D12FE94A4700847CF8 /* StatisticsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsPresenter.swift; sourceTree = "<group>"; };
+		3022F2D32FE94A4700847CF8 /* StatisticsRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsRouter.swift; sourceTree = "<group>"; };
+		3022F2D52FE94A4700847CF8 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		3022F2DA2FE94A4700847CF8 /* ExtendedServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtendedServices.swift; sourceTree = "<group>"; };
+		3022F2DB2FE94A4700847CF8 /* FeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackService.swift; sourceTree = "<group>"; };
+		3022F2DC2FE94A4700847CF8 /* QuestionPacksProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionPacksProvider.swift; sourceTree = "<group>"; };
+		3022F2DD2FE94A4700847CF8 /* QuizEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizEngine.swift; sourceTree = "<group>"; };
+		3022F2DE2FE94A4700847CF8 /* QuizQuestionProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizQuestionProvider.swift; sourceTree = "<group>"; };
+		3022F2DF2FE94A4700847CF8 /* Repositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repositories.swift; sourceTree = "<group>"; };
+		3022F2E02FE94A4700847CF8 /* SampleQuestionsProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleQuestionsProvider.swift; sourceTree = "<group>"; };
+		3022F2E12FE94A4700847CF8 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		3022F2E32FE94A4700847CF8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3022F2E42FE94A4700847CF8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3022F2E52FE94A4700847CF8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3022F2E62FE94A4700847CF8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3022F2E72FE94A4700847CF8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3022F2E92FE94A4700847CF8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3022F2EB2FE94A4700847CF8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3022F2EC2FE94A4700847CF8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		34B1FF131EF809F3C967C3DB /* Pods-184CineQuiz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-184CineQuiz.debug.xcconfig"; path = "Target Support Files/Pods-184CineQuiz/Pods-184CineQuiz.debug.xcconfig"; sourceTree = "<group>"; };
+		55D1305EBD870C769F168236 /* Pods_184CineQuiz.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_184CineQuiz.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA325D03BC3B606F2A9FDB5F /* Pods-184CineQuiz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-184CineQuiz.release.xcconfig"; path = "Target Support Files/Pods-184CineQuiz/Pods-184CineQuiz.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		3022DDB42FE5286400847CF8 /* Exceptions for "184CineQuiz" folder in "184CineQuiz" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 3022DDA12FE5286200847CF8 /* 184CineQuiz */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		3022DDA42FE5286200847CF8 /* 184CineQuiz */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				3022DDB42FE5286400847CF8 /* Exceptions for "184CineQuiz" folder in "184CineQuiz" target */,
-			);
-			path = 184CineQuiz;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3022DD9F2FE5286200847CF8 /* Frameworks */ = {
@@ -45,8 +203,10 @@
 		3022DD992FE5286200847CF8 = {
 			isa = PBXGroup;
 			children = (
-				3022DDA42FE5286200847CF8 /* 184CineQuiz */,
+				3022F2ED2FE94A4700847CF8 /* 184CineQuiz */,
 				3022DDA32FE5286200847CF8 /* Products */,
+				4A56ECDC25322CEAC0FA6E96 /* Pods */,
+				B13D5435818231ED0507F088 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +218,797 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		3022F2402FE94A4700847CF8 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3022F23F2FE94A4700847CF8 /* CineQuizApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3022F2432FE94A4700847CF8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2412FE94A4700847CF8 /* CustomCells.swift */,
+				3022F2422FE94A4700847CF8 /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		3022F2462FE94A4700847CF8 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2442FE94A4700847CF8 /* Date+Extensions.swift */,
+				3022F2452FE94A4700847CF8 /* View+Theme.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		3022F24A2FE94A4700847CF8 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2472FE94A4700847CF8 /* AppExternalLink.swift */,
+				3022F2482FE94A4700847CF8 /* AppRouter.swift */,
+				3022F2492FE94A4700847CF8 /* AppTheme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		3022F24B2FE94A4700847CF8 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2432FE94A4700847CF8 /* Components */,
+				3022F2462FE94A4700847CF8 /* Extensions */,
+				3022F24A2FE94A4700847CF8 /* Utilities */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		3022F2542FE94A4700847CF8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3022F24C2FE94A4700847CF8 /* AppSettings.swift */,
+				3022F24D2FE94A4700847CF8 /* FriendGameSetup.swift */,
+				3022F24E2FE94A4700847CF8 /* GameSessionRecord.swift */,
+				3022F24F2FE94A4700847CF8 /* GameStatistics.swift */,
+				3022F2502FE94A4700847CF8 /* LeaderboardEntry.swift */,
+				3022F2512FE94A4700847CF8 /* Question.swift */,
+				3022F2522FE94A4700847CF8 /* QuestionCollection.swift */,
+				3022F2532FE94A4700847CF8 /* QuizSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3022F2562FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2552FE94A4700847CF8 /* CollectionsEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2572FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2592FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2582FE94A4700847CF8 /* CollectionsPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F25A2FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F25C2FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F25B2FE94A4700847CF8 /* CollectionsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F25D2FE94A4700847CF8 /* Collections */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2562FE94A4700847CF8 /* Entity */,
+				3022F2572FE94A4700847CF8 /* Interactor */,
+				3022F2592FE94A4700847CF8 /* Presenter */,
+				3022F25A2FE94A4700847CF8 /* Router */,
+				3022F25C2FE94A4700847CF8 /* View */,
+			);
+			path = Collections;
+			sourceTree = "<group>";
+		};
+		3022F25F2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F25E2FE94A4700847CF8 /* FriendSetupEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2602FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2622FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2612FE94A4700847CF8 /* FriendSetupPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2632FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2652FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2642FE94A4700847CF8 /* FriendSetupView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2662FE94A4700847CF8 /* FriendSetup */ = {
+			isa = PBXGroup;
+			children = (
+				3022F25F2FE94A4700847CF8 /* Entity */,
+				3022F2602FE94A4700847CF8 /* Interactor */,
+				3022F2622FE94A4700847CF8 /* Presenter */,
+				3022F2632FE94A4700847CF8 /* Router */,
+				3022F2652FE94A4700847CF8 /* View */,
+			);
+			path = FriendSetup;
+			sourceTree = "<group>";
+		};
+		3022F2682FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2672FE94A4700847CF8 /* GameHistoryEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2692FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F26B2FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F26A2FE94A4700847CF8 /* GameHistoryPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F26C2FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F26E2FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F26D2FE94A4700847CF8 /* GameHistoryView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F26F2FE94A4700847CF8 /* GameHistory */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2682FE94A4700847CF8 /* Entity */,
+				3022F2692FE94A4700847CF8 /* Interactor */,
+				3022F26B2FE94A4700847CF8 /* Presenter */,
+				3022F26C2FE94A4700847CF8 /* Router */,
+				3022F26E2FE94A4700847CF8 /* View */,
+			);
+			path = GameHistory;
+			sourceTree = "<group>";
+		};
+		3022F2712FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2702FE94A4700847CF8 /* HomeEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2732FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2722FE94A4700847CF8 /* HomeInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2752FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2742FE94A4700847CF8 /* HomePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2772FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2762FE94A4700847CF8 /* HomeRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F27A2FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2782FE94A4700847CF8 /* HomeView.swift */,
+				3022F2792FE94A4700847CF8 /* HomeWidgets.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F27B2FE94A4700847CF8 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2712FE94A4700847CF8 /* Entity */,
+				3022F2732FE94A4700847CF8 /* Interactor */,
+				3022F2752FE94A4700847CF8 /* Presenter */,
+				3022F2772FE94A4700847CF8 /* Router */,
+				3022F27A2FE94A4700847CF8 /* View */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		3022F27D2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F27C2FE94A4700847CF8 /* LeaderboardEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F27F2FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F27E2FE94A4700847CF8 /* LeaderboardInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2812FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2802FE94A4700847CF8 /* LeaderboardPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2832FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2822FE94A4700847CF8 /* LeaderboardRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2852FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2842FE94A4700847CF8 /* LeaderboardView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2862FE94A4700847CF8 /* Leaderboard */ = {
+			isa = PBXGroup;
+			children = (
+				3022F27D2FE94A4700847CF8 /* Entity */,
+				3022F27F2FE94A4700847CF8 /* Interactor */,
+				3022F2812FE94A4700847CF8 /* Presenter */,
+				3022F2832FE94A4700847CF8 /* Router */,
+				3022F2852FE94A4700847CF8 /* View */,
+			);
+			path = Leaderboard;
+			sourceTree = "<group>";
+		};
+		3022F2882FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2872FE94A4700847CF8 /* MyQuestionsEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F28A2FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2892FE94A4700847CF8 /* MyQuestionsInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F28C2FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F28B2FE94A4700847CF8 /* MyQuestionsPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F28E2FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F28D2FE94A4700847CF8 /* MyQuestionsRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2902FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F28F2FE94A4700847CF8 /* MyQuestionsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2912FE94A4700847CF8 /* MyQuestions */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2882FE94A4700847CF8 /* Entity */,
+				3022F28A2FE94A4700847CF8 /* Interactor */,
+				3022F28C2FE94A4700847CF8 /* Presenter */,
+				3022F28E2FE94A4700847CF8 /* Router */,
+				3022F2902FE94A4700847CF8 /* View */,
+			);
+			path = MyQuestions;
+			sourceTree = "<group>";
+		};
+		3022F2932FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2922FE94A4700847CF8 /* OnboardingEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2952FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2942FE94A4700847CF8 /* OnboardingPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2972FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2962FE94A4700847CF8 /* OnboardingView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2982FE94A4700847CF8 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2932FE94A4700847CF8 /* Entity */,
+				3022F2952FE94A4700847CF8 /* Presenter */,
+				3022F2972FE94A4700847CF8 /* View */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		3022F29A2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2992FE94A4700847CF8 /* PackPickerEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F29B2FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F29D2FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F29C2FE94A4700847CF8 /* PackPickerPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F29E2FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2A02FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F29F2FE94A4700847CF8 /* PackPickerView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2A12FE94A4700847CF8 /* PackPicker */ = {
+			isa = PBXGroup;
+			children = (
+				3022F29A2FE94A4700847CF8 /* Entity */,
+				3022F29B2FE94A4700847CF8 /* Interactor */,
+				3022F29D2FE94A4700847CF8 /* Presenter */,
+				3022F29E2FE94A4700847CF8 /* Router */,
+				3022F2A02FE94A4700847CF8 /* View */,
+			);
+			path = PackPicker;
+			sourceTree = "<group>";
+		};
+		3022F2A32FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2A22FE94A4700847CF8 /* QuestionCreateEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2A52FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2A42FE94A4700847CF8 /* QuestionCreateInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2A72FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2A62FE94A4700847CF8 /* QuestionCreatePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2A92FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2A82FE94A4700847CF8 /* QuestionCreateRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2AB2FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2AA2FE94A4700847CF8 /* QuestionCreateView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2AC2FE94A4700847CF8 /* QuestionCreate */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2A32FE94A4700847CF8 /* Entity */,
+				3022F2A52FE94A4700847CF8 /* Interactor */,
+				3022F2A72FE94A4700847CF8 /* Presenter */,
+				3022F2A92FE94A4700847CF8 /* Router */,
+				3022F2AB2FE94A4700847CF8 /* View */,
+			);
+			path = QuestionCreate;
+			sourceTree = "<group>";
+		};
+		3022F2AE2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2AD2FE94A4700847CF8 /* QuizEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2B02FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2AF2FE94A4700847CF8 /* QuizInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2B22FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2B12FE94A4700847CF8 /* QuizPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2B42FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2B32FE94A4700847CF8 /* QuizRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2B72FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2B52FE94A4700847CF8 /* QuizModuleContainer.swift */,
+				3022F2B62FE94A4700847CF8 /* QuizView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2B82FE94A4700847CF8 /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2AE2FE94A4700847CF8 /* Entity */,
+				3022F2B02FE94A4700847CF8 /* Interactor */,
+				3022F2B22FE94A4700847CF8 /* Presenter */,
+				3022F2B42FE94A4700847CF8 /* Router */,
+				3022F2B72FE94A4700847CF8 /* View */,
+			);
+			path = Quiz;
+			sourceTree = "<group>";
+		};
+		3022F2BA2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2B92FE94A4700847CF8 /* ResultsEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2BC2FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2BB2FE94A4700847CF8 /* ResultsInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2BE2FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2BD2FE94A4700847CF8 /* ResultsPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2C02FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2BF2FE94A4700847CF8 /* ResultsRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2C22FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2C12FE94A4700847CF8 /* ResultsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2C32FE94A4700847CF8 /* Results */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2BA2FE94A4700847CF8 /* Entity */,
+				3022F2BC2FE94A4700847CF8 /* Interactor */,
+				3022F2BE2FE94A4700847CF8 /* Presenter */,
+				3022F2C02FE94A4700847CF8 /* Router */,
+				3022F2C22FE94A4700847CF8 /* View */,
+			);
+			path = Results;
+			sourceTree = "<group>";
+		};
+		3022F2C52FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2C42FE94A4700847CF8 /* SettingsEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2C62FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2C82FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2C72FE94A4700847CF8 /* SettingsPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2C92FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2CB2FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2CA2FE94A4700847CF8 /* SettingsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2CC2FE94A4700847CF8 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2C52FE94A4700847CF8 /* Entity */,
+				3022F2C62FE94A4700847CF8 /* Interactor */,
+				3022F2C82FE94A4700847CF8 /* Presenter */,
+				3022F2C92FE94A4700847CF8 /* Router */,
+				3022F2CB2FE94A4700847CF8 /* View */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3022F2CE2FE94A4700847CF8 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2CD2FE94A4700847CF8 /* StatisticsEntity.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		3022F2D02FE94A4700847CF8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2CF2FE94A4700847CF8 /* StatisticsInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		3022F2D22FE94A4700847CF8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2D12FE94A4700847CF8 /* StatisticsPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		3022F2D42FE94A4700847CF8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2D32FE94A4700847CF8 /* StatisticsRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		3022F2D62FE94A4700847CF8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2D52FE94A4700847CF8 /* StatisticsView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		3022F2D72FE94A4700847CF8 /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2CE2FE94A4700847CF8 /* Entity */,
+				3022F2D02FE94A4700847CF8 /* Interactor */,
+				3022F2D22FE94A4700847CF8 /* Presenter */,
+				3022F2D42FE94A4700847CF8 /* Router */,
+				3022F2D62FE94A4700847CF8 /* View */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		3022F2D82FE94A4700847CF8 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				3022F25D2FE94A4700847CF8 /* Collections */,
+				3022F2662FE94A4700847CF8 /* FriendSetup */,
+				3022F26F2FE94A4700847CF8 /* GameHistory */,
+				3022F27B2FE94A4700847CF8 /* Home */,
+				3022F2862FE94A4700847CF8 /* Leaderboard */,
+				3022F2912FE94A4700847CF8 /* MyQuestions */,
+				3022F2982FE94A4700847CF8 /* Onboarding */,
+				3022F2A12FE94A4700847CF8 /* PackPicker */,
+				3022F2AC2FE94A4700847CF8 /* QuestionCreate */,
+				3022F2B82FE94A4700847CF8 /* Quiz */,
+				3022F2C32FE94A4700847CF8 /* Results */,
+				3022F2CC2FE94A4700847CF8 /* Settings */,
+				3022F2D72FE94A4700847CF8 /* Statistics */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		3022F2D92FE94A4700847CF8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3022F2E22FE94A4700847CF8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2DA2FE94A4700847CF8 /* ExtendedServices.swift */,
+				3022F2DB2FE94A4700847CF8 /* FeedbackService.swift */,
+				3022F2DC2FE94A4700847CF8 /* QuestionPacksProvider.swift */,
+				3022F2DD2FE94A4700847CF8 /* QuizEngine.swift */,
+				3022F2DE2FE94A4700847CF8 /* QuizQuestionProvider.swift */,
+				3022F2DF2FE94A4700847CF8 /* Repositories.swift */,
+				3022F2E02FE94A4700847CF8 /* SampleQuestionsProvider.swift */,
+				3022F2E12FE94A4700847CF8 /* StorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3022F2ED2FE94A4700847CF8 /* 184CineQuiz */ = {
+			isa = PBXGroup;
+			children = (
+				3022F2402FE94A4700847CF8 /* App */,
+				3022F24B2FE94A4700847CF8 /* Common */,
+				3022F2542FE94A4700847CF8 /* Models */,
+				3022F2D82FE94A4700847CF8 /* Modules */,
+				3022F2D92FE94A4700847CF8 /* Resources */,
+				3022F2E22FE94A4700847CF8 /* Services */,
+				3022F2E32FE94A4700847CF8 /* AppDelegate.swift */,
+				3022F2E42FE94A4700847CF8 /* Assets.xcassets */,
+				3022F2E52FE94A4700847CF8 /* ContentView.swift */,
+				3022F2E62FE94A4700847CF8 /* Info.plist */,
+				3022F2E82FE94A4700847CF8 /* LaunchScreen.storyboard */,
+				3022F2EA2FE94A4700847CF8 /* Main.storyboard */,
+				3022F2EB2FE94A4700847CF8 /* SceneDelegate.swift */,
+				3022F2EC2FE94A4700847CF8 /* ViewController.swift */,
+			);
+			path = 184CineQuiz;
+			sourceTree = "<group>";
+		};
+		4A56ECDC25322CEAC0FA6E96 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				34B1FF131EF809F3C967C3DB /* Pods-184CineQuiz.debug.xcconfig */,
+				FA325D03BC3B606F2A9FDB5F /* Pods-184CineQuiz.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B13D5435818231ED0507F088 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				55D1305EBD870C769F168236 /* Pods_184CineQuiz.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +1016,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3022DDB52FE5286400847CF8 /* Build configuration list for PBXNativeTarget "184CineQuiz" */;
 			buildPhases = (
+				C54F595CF4ECB09796FA257A /* [CP] Check Pods Manifest.lock */,
 				3022DD9E2FE5286200847CF8 /* Sources */,
 				3022DD9F2FE5286200847CF8 /* Frameworks */,
 				3022DDA02FE5286200847CF8 /* Resources */,
@@ -73,12 +1025,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				3022DDA42FE5286200847CF8 /* 184CineQuiz */,
-			);
 			name = 184CineQuiz;
-			packageProductDependencies = (
-			);
 			productName = 184CineQuiz;
 			productReference = 3022DDA22FE5286200847CF8 /* 184CineQuiz.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +1046,7 @@
 				};
 			};
 			buildConfigurationList = 3022DD9D2FE5286200847CF8 /* Build configuration list for PBXProject "184CineQuiz" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -107,7 +1055,6 @@
 			);
 			mainGroup = 3022DD992FE5286200847CF8;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 3022DDA32FE5286200847CF8 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +1069,155 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3022F2EE2FE94A4700847CF8 /* Assets.xcassets in Resources */,
+				3022F2F02FE94A4700847CF8 /* LaunchScreen.storyboard in Resources */,
+				3022F2F12FE94A4700847CF8 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C54F595CF4ECB09796FA257A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-184CineQuiz-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3022DD9E2FE5286200847CF8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3022F2F22FE94A4700847CF8 /* CineQuizApp.swift in Sources */,
+				3022F2F32FE94A4700847CF8 /* CustomCells.swift in Sources */,
+				3022F2F42FE94A4700847CF8 /* SharedComponents.swift in Sources */,
+				3022F2F52FE94A4700847CF8 /* Date+Extensions.swift in Sources */,
+				3022F2F62FE94A4700847CF8 /* View+Theme.swift in Sources */,
+				3022F2F72FE94A4700847CF8 /* AppExternalLink.swift in Sources */,
+				3022F2F82FE94A4700847CF8 /* AppRouter.swift in Sources */,
+				3022F2F92FE94A4700847CF8 /* AppTheme.swift in Sources */,
+				3022F2FA2FE94A4700847CF8 /* AppSettings.swift in Sources */,
+				3022F2FB2FE94A4700847CF8 /* FriendGameSetup.swift in Sources */,
+				3022F2FC2FE94A4700847CF8 /* GameSessionRecord.swift in Sources */,
+				3022F2FD2FE94A4700847CF8 /* GameStatistics.swift in Sources */,
+				3022F2FE2FE94A4700847CF8 /* LeaderboardEntry.swift in Sources */,
+				3022F2FF2FE94A4700847CF8 /* Question.swift in Sources */,
+				3022F3002FE94A4700847CF8 /* QuestionCollection.swift in Sources */,
+				3022F3012FE94A4700847CF8 /* QuizSession.swift in Sources */,
+				3022F3022FE94A4700847CF8 /* CollectionsEntity.swift in Sources */,
+				3022F3032FE94A4700847CF8 /* CollectionsPresenter.swift in Sources */,
+				3022F3042FE94A4700847CF8 /* CollectionsView.swift in Sources */,
+				3022F3052FE94A4700847CF8 /* FriendSetupEntity.swift in Sources */,
+				3022F3062FE94A4700847CF8 /* FriendSetupPresenter.swift in Sources */,
+				3022F3072FE94A4700847CF8 /* FriendSetupView.swift in Sources */,
+				3022F3082FE94A4700847CF8 /* GameHistoryEntity.swift in Sources */,
+				3022F3092FE94A4700847CF8 /* GameHistoryPresenter.swift in Sources */,
+				3022F30A2FE94A4700847CF8 /* GameHistoryView.swift in Sources */,
+				3022F30B2FE94A4700847CF8 /* HomeEntity.swift in Sources */,
+				3022F30C2FE94A4700847CF8 /* HomeInteractor.swift in Sources */,
+				3022F30D2FE94A4700847CF8 /* HomePresenter.swift in Sources */,
+				3022F30E2FE94A4700847CF8 /* HomeRouter.swift in Sources */,
+				3022F30F2FE94A4700847CF8 /* HomeView.swift in Sources */,
+				3022F3102FE94A4700847CF8 /* HomeWidgets.swift in Sources */,
+				3022F3112FE94A4700847CF8 /* LeaderboardEntity.swift in Sources */,
+				3022F3122FE94A4700847CF8 /* LeaderboardInteractor.swift in Sources */,
+				3022F3132FE94A4700847CF8 /* LeaderboardPresenter.swift in Sources */,
+				3022F3142FE94A4700847CF8 /* LeaderboardRouter.swift in Sources */,
+				3022F3152FE94A4700847CF8 /* LeaderboardView.swift in Sources */,
+				3022F3162FE94A4700847CF8 /* MyQuestionsEntity.swift in Sources */,
+				3022F3172FE94A4700847CF8 /* MyQuestionsInteractor.swift in Sources */,
+				3022F3182FE94A4700847CF8 /* MyQuestionsPresenter.swift in Sources */,
+				3022F3192FE94A4700847CF8 /* MyQuestionsRouter.swift in Sources */,
+				3022F31A2FE94A4700847CF8 /* MyQuestionsView.swift in Sources */,
+				3022F31B2FE94A4700847CF8 /* OnboardingEntity.swift in Sources */,
+				3022F31C2FE94A4700847CF8 /* OnboardingPresenter.swift in Sources */,
+				3022F31D2FE94A4700847CF8 /* OnboardingView.swift in Sources */,
+				3022F31E2FE94A4700847CF8 /* PackPickerEntity.swift in Sources */,
+				3022F31F2FE94A4700847CF8 /* PackPickerPresenter.swift in Sources */,
+				3022F3202FE94A4700847CF8 /* PackPickerView.swift in Sources */,
+				3022F3212FE94A4700847CF8 /* QuestionCreateEntity.swift in Sources */,
+				3022F3222FE94A4700847CF8 /* QuestionCreateInteractor.swift in Sources */,
+				3022F3232FE94A4700847CF8 /* QuestionCreatePresenter.swift in Sources */,
+				3022F3242FE94A4700847CF8 /* QuestionCreateRouter.swift in Sources */,
+				3022F3252FE94A4700847CF8 /* QuestionCreateView.swift in Sources */,
+				3022F3262FE94A4700847CF8 /* QuizEntity.swift in Sources */,
+				3022F3272FE94A4700847CF8 /* QuizInteractor.swift in Sources */,
+				3022F3282FE94A4700847CF8 /* QuizPresenter.swift in Sources */,
+				3022F3292FE94A4700847CF8 /* QuizRouter.swift in Sources */,
+				3022F32A2FE94A4700847CF8 /* QuizModuleContainer.swift in Sources */,
+				3022F32B2FE94A4700847CF8 /* QuizView.swift in Sources */,
+				3022F32C2FE94A4700847CF8 /* ResultsEntity.swift in Sources */,
+				3022F32D2FE94A4700847CF8 /* ResultsInteractor.swift in Sources */,
+				3022F32E2FE94A4700847CF8 /* ResultsPresenter.swift in Sources */,
+				3022F32F2FE94A4700847CF8 /* ResultsRouter.swift in Sources */,
+				3022F3302FE94A4700847CF8 /* ResultsView.swift in Sources */,
+				3022F3312FE94A4700847CF8 /* SettingsEntity.swift in Sources */,
+				3022F3322FE94A4700847CF8 /* SettingsPresenter.swift in Sources */,
+				3022F3332FE94A4700847CF8 /* SettingsView.swift in Sources */,
+				3022F3342FE94A4700847CF8 /* StatisticsEntity.swift in Sources */,
+				3022F3352FE94A4700847CF8 /* StatisticsInteractor.swift in Sources */,
+				3022F3362FE94A4700847CF8 /* StatisticsPresenter.swift in Sources */,
+				3022F3372FE94A4700847CF8 /* StatisticsRouter.swift in Sources */,
+				3022F3382FE94A4700847CF8 /* StatisticsView.swift in Sources */,
+				3022F3392FE94A4700847CF8 /* ExtendedServices.swift in Sources */,
+				3022F33A2FE94A4700847CF8 /* FeedbackService.swift in Sources */,
+				3022F33B2FE94A4700847CF8 /* QuestionPacksProvider.swift in Sources */,
+				3022F33C2FE94A4700847CF8 /* QuizEngine.swift in Sources */,
+				3022F33D2FE94A4700847CF8 /* QuizQuestionProvider.swift in Sources */,
+				3022F33E2FE94A4700847CF8 /* Repositories.swift in Sources */,
+				3022F33F2FE94A4700847CF8 /* SampleQuestionsProvider.swift in Sources */,
+				3022F3402FE94A4700847CF8 /* StorageService.swift in Sources */,
+				3022F3412FE94A4700847CF8 /* AppDelegate.swift in Sources */,
+				3022F3422FE94A4700847CF8 /* ContentView.swift in Sources */,
+				3022F3432FE94A4700847CF8 /* SceneDelegate.swift in Sources */,
+				3022F3442FE94A4700847CF8 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		3022F2E82FE94A4700847CF8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3022F2E72FE94A4700847CF8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		3022F2EA2FE94A4700847CF8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3022F2E92FE94A4700847CF8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		3022DDB62FE5286400847CF8 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 34B1FF131EF809F3C967C3DB /* Pods-184CineQuiz.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +1225,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 184CineQuiz/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Scene Sage";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-84CineQuiz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ami.sc3n3s7g3;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		3022DDB72FE5286400847CF8 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA325D03BC3B606F2A9FDB5F /* Pods-184CineQuiz.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +1263,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 184CineQuiz/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Scene Sage";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-84CineQuiz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ami.sc3n3s7g3;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
